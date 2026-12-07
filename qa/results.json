@@ -1,0 +1,13 @@
+{
+  "desktopOrbit": true,
+  "wheel": true,
+  "idleHold": true,
+  "idleResume": true,
+  "touchDrag": true,
+  "pinch": true,
+  "fingersReleased": true,
+  "reducedMotion": true,
+  "angles": 33,
+  "combinedLoop": true,
+  "browserErrors": 0
+}
